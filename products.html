@@ -8,7 +8,6 @@
   <title>产品详情 · caixy</title>
   <link rel="icon" href="assets/twinklebot-icon.webp" type="image/webp">
   <link rel="stylesheet" href="styles.css">
-  <script defer src="catalog.js?v=e676d59"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
@@ -36,5 +35,11 @@
     <a class="wordmark" href="index.html">caixy</a>
     <a href="caixy-resume.pdf" download>项目简历 PDF</a>
   </footer>
+  <script>
+    const catalog = document.createElement('script');
+    const version = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+    catalog.src = `catalog.js?v=${version}`;
+    document.body.append(catalog);
+  </script>
 </body>
 </html>

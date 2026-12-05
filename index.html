@@ -3,45 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="caixy 的软件作品。浏览 AI 应用、跨平台工具和 macOS 软件，按平台查找安装包。">
-  <meta name="theme-color" content="#f5f8fe">
-  <title>caixy · 软件作品</title>
+  <meta name="description" content="浏览 caixy 的独立软件作品，选择你的平台，下载安装包或前往应用商店。">
+  <meta name="theme-color" content="#f4f6f1">
+  <title>应用与下载 · caixy</title>
   <link rel="icon" href="assets/twinklebot-icon.webp" type="image/webp">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=268130282f62">
 </head>
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
   <header class="site-header shell">
     <a class="wordmark" href="index.html" aria-current="page">caixy</a>
     <nav aria-label="主导航">
-      <a class="home-nav" href="#projects">应用目录</a>
+      <a href="#projects" aria-current="location">应用</a>
       <a href="products.html">产品详情</a>
-      <a href="https://caixy.xin/">博客</a>
-      <a class="github-link" href="https://github.com/caixy-plus">GitHub</a>
+      <a class="secondary-nav" href="https://caixy.xin/">博客</a>
+      <a class="secondary-nav" href="https://github.com/caixy-plus">GitHub</a>
     </nav>
   </header>
   <main id="main" class="shell">
-    <section class="hero" aria-labelledby="home-heading">
-      <div class="hero-copy">
-        <h1 id="home-heading">我的软件作品</h1>
-        <p>我是 caixy。我做 AI 应用、跨平台工具和 macOS 小软件。</p>
-      </div>
-      <a class="spotlight" href="products.html#twinklebot">
-        <img src="assets/twinklebot-icon.webp" width="48" height="48" alt="">
-        <div>
-          <span>近期更新</span>
-          <strong>TwinkleBot 1.1.2</strong>
-          <small>移动端配对与任务进度同步</small>
-        </div>
-      </a>
-    </section>
-
     <section id="projects" aria-labelledby="catalog-heading">
       <div class="catalog-toolbar">
-        <div class="catalog-heading">
-          <h2 id="catalog-heading">应用目录</h2>
-          <p id="app-count" role="status"></p>
-        </div>
+        <h1 id="catalog-heading">应用与下载</h1>
         <div class="platform-filters" role="group" aria-label="按下载平台筛选" hidden>
           <button type="button" data-platform="all" aria-pressed="true">全部</button>
           <button type="button" data-platform="macOS" aria-pressed="false">macOS</button>
@@ -51,6 +33,7 @@
           <button type="button" data-platform="Web" aria-pressed="false">Web</button>
         </div>
       </div>
+      <p id="app-count" class="visually-hidden" role="status"></p>
       <div class="app-grid" id="app-grid"></div>
       <noscript><p>启用 JavaScript 可浏览应用目录和平台筛选。也可以在 <a href="https://github.com/caixy-plus?tab=repositories">GitHub</a> 浏览项目和发布记录。</p></noscript>
     </section>
@@ -71,6 +54,13 @@
     <a class="wordmark" href="index.html">caixy</a>
     <a href="caixy-resume.pdf" download>项目简历 PDF</a>
   </footer>
+  <dialog class="download-dialog" id="download-dialog" aria-labelledby="download-title">
+    <div class="dialog-heading">
+      <h2 id="download-title"></h2>
+      <form method="dialog"><button class="close-button" autofocus>关闭</button></form>
+    </div>
+    <div id="download-options"></div>
+  </dialog>
   <script>
     const catalog = document.createElement('script');
     const version = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;

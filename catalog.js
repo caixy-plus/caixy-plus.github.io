@@ -48,16 +48,6 @@ const apps = [
     ]
   },
   {
-    id: 'port-process', name: 'PortProcess', summary: '端口与进程管理', tone: 'blue', icon: true,
-    repo: 'port-process', version: 'v1.1.3',
-    description: '查找端口占用，按进程名、端口号或 PID 检索，并在确认后结束选中的进程。',
-    features: ['端口搜索', '进程列表', '自动刷新'],
-    downloads: [
-      ['macOS', 'DMG', release('port-process', 'v1.1.3', 'PortProcess-macos.dmg')],
-      ['Windows', 'MSI', release('port-process', 'v1.1.3', 'PortProcess-windows.msi')]
-    ]
-  },
-  {
     id: 'metronome', name: '极致节拍器', summary: '练习与演奏节拍器', tone: 'pink', icon: true,
     repo: 'metronome', version: 'v1.4.3',
     description: '适合练习与演奏的跨平台节拍器，提供声音和界面闪烁两种节拍反馈。',
@@ -76,28 +66,6 @@ const apps = [
     features: ['CPU 与 GPU 温度', '历史曲线', '分级风扇规则'],
     downloads: [
       ['macOS', 'Apple Silicon · PKG', release('thermal-fan-guard', 'v2.3', 'MyFans-2.3.pkg')]
-    ]
-  },
-  {
-    id: 'appcat', name: 'AppCat', summary: 'macOS 应用卸载', tone: 'pink', icon: true,
-    repo: 'cc-cat', version: 'v0.1.3',
-    description: 'SwiftUI 卸载工具，识别应用关联的配置与文件，让用户在移除前审阅候选项。',
-    features: ['关联文件审阅', '卸载记录', '恢复路径'],
-    downloads: [
-      ['macOS', 'DMG', release('cc-cat', 'v0.1.3', 'AppCat-v0.1.3.dmg')]
-    ]
-  },
-  {
-    id: 'app-market', name: 'App Market', summary: '应用商城客户端', tone: 'green', icon: true,
-    repo: 'app-market', version: 'v1.0',
-    description: '用于浏览、搜索和管理应用的 Flutter 客户端，支持分类、版本信息与安装管理。',
-    features: ['应用检索', '版本浏览', '安装管理'],
-    note: '账号和应用目录等功能需要连接相应服务。',
-    downloads: [
-      ['macOS', 'DMG', release('app-market', 'v1.0', 'app-market-macos.dmg')],
-      ['Windows', 'MSI', release('app-market', 'v1.0', 'app-market-windows.msi')],
-      ['Android', 'APK', release('app-market', 'v1.0', 'app-market-android.apk')],
-      ['Web', '静态构建 · ZIP', release('app-market', 'v1.0', 'app-market-web.zip')]
     ]
   },
   {

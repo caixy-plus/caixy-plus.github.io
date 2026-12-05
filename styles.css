@@ -107,7 +107,6 @@ nav a:hover { text-decoration: underline; }
 
 .button-primary { background: var(--ink); color: #fffaf2; }
 .button-primary:hover { background: var(--accent); color: white; text-decoration: none; }
-.button span { font: 500 0.72rem var(--mono); color: #ffd7c5; }
 
 .intro {
   display: grid;
@@ -133,16 +132,14 @@ nav a:hover { text-decoration: underline; }
 .intro-title { font-size: clamp(1.32rem, 2.65vw, 2.03rem); font-weight: 700; line-height: 1.35; }
 .intro-summary { max-width: 37rem; margin-top: 0.85rem; color: var(--body); font-size: clamp(1rem, 1.55vw, 1.17rem); }
 
-.profile-details {
+.blog-note {
   border-top: 2px solid var(--accent-bright);
   border-bottom: 1px solid var(--line);
   padding-block: 1.1rem;
 }
 
-.profile-details dl { display: grid; gap: 0.85rem; }
-.profile-details dt { color: var(--muted); font-size: 0.875rem; }
-.profile-details dd { font-size: 0.97rem; font-weight: 650; }
-.profile-details a { font-family: var(--mono); }
+.blog-note p { color: var(--muted); font-size: 0.875rem; }
+.blog-note a { font-size: 1.16rem; font-weight: 700; }
 
 .section-heading {
   align-items: baseline;
@@ -249,6 +246,7 @@ nav a:hover { text-decoration: underline; }
 .project-row .project-links { margin: 0; white-space: nowrap; }
 .site-footer { padding-block: 1.8rem 2.5rem; }
 .site-footer > a:last-child { font-size: 0.9rem; color: var(--muted); }
+.site-footer span:not(.mark) { margin-left: 0.25em; font-family: var(--mono); }
 
 @media (max-width: 52rem) {
   .shell { width: calc(100% - 3rem); }
@@ -261,16 +259,11 @@ nav a:hover { text-decoration: underline; }
   .site-header { min-height: 4.75rem; }
   nav { gap: 1rem; }
   .intro { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
-  .profile-details dl { grid-template-columns: auto 1fr; gap: 1rem; }
+  .blog-note { display: flex; align-items: baseline; gap: 0.8rem; }
   .recent-grid { grid-template-columns: minmax(0, 1fr); }
   .project-row { grid-template-columns: minmax(0, 1fr) auto; gap: 0.5rem 1rem; }
   .project-row > p { grid-column: 1 / -1; grid-row: 2; }
   .project-row .project-links { grid-column: 2; grid-row: 1; }
-}
-
-@media (max-width: 22rem) {
-  .project-nav { display: none; }
-  .profile-details dl { grid-template-columns: minmax(0, 1fr); }
 }
 
 @page { size: A4; margin: 14mm 17mm; }
@@ -280,15 +273,11 @@ nav a:hover { text-decoration: underline; }
   html { font-size: 11pt; }
   body { line-height: 1.54; }
   .shell { width: 100%; }
-  .site-header, .site-footer, .skip-link, .feature-media { display: none; }
+  .site-header, .site-footer, .skip-link, .feature-media, .blog-note { display: none; }
   .intro { display: block; padding: 0 0 14pt; }
   .intro h1 { font-size: 35pt; margin-block: 0.1em 0.18em; }
   .intro-title { font-size: 17pt; }
   .intro-summary { font-size: 11pt; margin-top: 4pt; }
-  .profile-details { border: 0; padding-block: 6pt 0; }
-  .profile-details dl, .profile-details dl > div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 5pt; }
-  .profile-details dl { gap: 6pt 18pt; }
-  .profile-details dd { font-weight: 500; font-size: 10pt; }
   .section-heading { padding-block: 9pt 6pt; }
   .section-heading h2 { font-size: 15pt; }
   .feature, .project-card {

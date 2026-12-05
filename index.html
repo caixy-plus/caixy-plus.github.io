@@ -3,41 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="蔡新云的项目简历，收录 TwinkleBot、Agent Sync、Klip 等 AI 应用、开发者工具与跨平台软件。">
+  <meta name="description" content="蔡新云的个人主页，分享 TwinkleBot、Agent Sync、Klip 等项目和开发笔记。">
   <meta name="theme-color" content="#f7f5ef">
-  <title>蔡新云 · 项目简历</title>
+  <title>蔡新云 · 个人主页</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
   <header class="site-header shell">
     <a class="wordmark" href="#main"><span class="mark" aria-hidden="true"></span>caixy</a>
-    <nav aria-label="页内导航">
-      <a class="project-nav" href="#projects">项目</a>
-      <a class="button button-primary" href="caixy-resume.pdf" download>下载简历 <span>PDF</span></a>
+    <nav aria-label="主导航">
+      <a href="#projects">项目</a>
+      <a class="button button-primary" href="https://github.com/caixy-plus">GitHub</a>
     </nav>
   </header>
 
   <main id="main" class="shell">
     <section class="intro" aria-labelledby="name">
       <div class="intro-copy">
-        <p class="eyebrow"><span class="mark" aria-hidden="true"></span>项目简历</p>
+        <p class="eyebrow"><span class="mark" aria-hidden="true"></span>你好，我是</p>
         <h1 id="name">蔡新云<span aria-hidden="true">.</span></h1>
-        <p class="intro-title">AI 应用与跨平台软件开发</p>
-        <p class="intro-summary">我开发多智能体工作台、跨工具配置管理和 macOS 应用，关注桌面与移动端之间的工作流，以及工具在真实使用中的可靠性。</p>
+        <p class="intro-title">我做 AI 应用和跨平台工具。</p>
+        <p class="intro-summary">最近在做 <a href="#twinklebot">TwinkleBot</a> 和 <a href="#agent-sync">Agent Sync</a>，一个让 AI 助手跨设备协作，一个让不同的编程助手共用一套配置。我也开发离线 macOS 应用。</p>
       </div>
-      <div class="profile-details">
-        <dl>
-          <div>
-            <dt>GitHub</dt>
-            <dd><a href="https://github.com/caixy-plus">@caixy-plus</a></dd>
-          </div>
-          <div>
-            <dt>技术栈</dt>
-            <dd>TypeScript · Dart · Swift · Rust</dd>
-          </div>
-        </dl>
-      </div>
+      <aside class="blog-note" aria-labelledby="blog-label">
+        <p id="blog-label">博客</p>
+        <a href="https://caixy.xin/">代码随手记</a>
+      </aside>
     </section>
 
     <section id="projects" class="projects" aria-labelledby="project-heading">
@@ -46,7 +38,7 @@
         <p class="update">更新于 <time datetime="2026-12-05">2026.12</time></p>
       </div>
 
-      <article class="feature">
+      <article id="twinklebot" class="feature">
         <div class="feature-copy">
           <p class="project-meta">多智能体工作台<span>·</span>TypeScript</p>
           <h3>TwinkleBot</h3>
@@ -64,7 +56,7 @@
       </article>
 
       <div class="recent-grid">
-        <article class="project-card">
+        <article id="agent-sync" class="project-card">
           <p class="project-meta">开发者工具<span>·</span>Dart / Flutter / Shell</p>
           <h3>Agent Sync</h3>
           <p>用同一套配置管理 Codex、Claude Code、Cursor 等工具的规则、技能与钩子。桌面端提供配置差异审阅、自动同步、健康检查和备份。</p>
@@ -122,7 +114,7 @@
 
   <footer class="site-footer shell">
     <a class="wordmark" href="#main"><span class="mark" aria-hidden="true"></span>caixy</a>
-    <a href="https://github.com/caixy-plus">GitHub 主页</a>
+    <a href="caixy-resume.pdf" download>下载项目简历 <span>PDF</span></a>
   </footer>
 </body>
 </html>
